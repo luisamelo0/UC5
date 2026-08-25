@@ -1,0 +1,172 @@
+#texto-lançamentos,
+#texto-críticas {
+display: none;
+}
+ 
+/* Reset */
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body {
+font-family: 'Poppins', sans-serif;
+background-color: #141414;
+color: white;
+line-height: 1.6;
+}
+/* Cabeçalho */
+header {
+background: linear-gradient(90deg, #e50914, #b20710);
+text-align: center;
+padding: 30px;
+}
+
+header h1 {
+font-size: 3rem;
+}
+.cargo {
+margin-top: 10px;
+font-size: 1.1rem;
+}
+
+/* Menu */
+nav {
+margin-top: 20px;
+}
+
+nav a {
+color: white;
+text-decoration: none;
+margin: 0 15px;
+font-weight: 600;
+transition: 0.3s;
+}
+
+nav a:hover {
+color: #ffd700;
+}
+/* Conteúdo */
+main {
+max-width: 1000px;
+margin: auto;
+padding: 30px;
+}
+
+/* Hero */
+#hero {
+text-align: center;
+margin-bottom: 50px;
+}
+
+#hero h2 {
+margin-bottom: 20px;
+font-size: 2.2rem;
+}
+
+#hero img {
+width: 100%;
+max-width: 700px;
+border-radius: 15px;
+box-shadow: 0 0 20px rgba(255,255,255,0.2);
+}
+
+/* Seções */
+section {
+background-color: #1f1f1f;
+margin-bottom: 25px;
+padding: 25px;
+border-radius: 15px;
+box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+}
+
+section h2 {
+color: #ffd700;
+margin-bottom: 15px;
+}
+
+/* Botões */
+button {
+margin-top: 15px;
+padding: 12px 24px;
+border: none;
+border-radius: 25px;
+background-color: #e50914;
+color: white;
+font-size: 1rem;
+cursor: pointer;
+transition: 0.3s;
+}
+
+button:hover {
+background-color: #ff1f2d;
+transform: scale(1.05);
+}
+
+/* Lista de lançamentos */
+ul {
+margin-top: 15px;
+padding-left: 20px;
+}
+
+li {
+margin-bottom: 10px;
+}
+
+.mes {
+color: #ffd700;
+font-size: 1.6rem;
+margin-top: 20px;
+margin-bottom: 15px;
+border-left: 5px solid #e50914;
+padding-left: 10px;
+}
+
+.lista-críticas {
+margin-top: 10px;
+}
+
+.card-review {
+background-color: #252525;
+border-left: 5px solid #ffd700;
+padding: 20px;
+margin-top: 20px;
+border-radius: 15px;
+box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+}
+
+.card-review h3 {
+color: #ffd700;
+font-size: 1.8rem;
+margin-bottom: 10px;
+}
+
+.info-críticas {
+color: #e50914;
+font-weight: bold;
+margin-bottom: 15px;
+}
+
+.review {
+line-height: 1.8;
+text-align: justify;
+}
+
+.card-review {
+display: flex;
+gap: 20px;
+align-items: flex-start;
+}
+
+.card-review img {
+width: 180px;
+border-radius: 10px;
+}
+
+/* Rodapé */
+footer {
+text-align: center;
+padding: 20px;
+background-color: #111;
+margin-top: 30px;
+}
